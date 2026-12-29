@@ -1,61 +1,63 @@
-# 📊 Análisis Visual y Exploratorio de Factores Económicos (NUTS 2) (España | UE)
+**Language:** [English](README.md) | [Español](README.es.md)
 
-> **Proyecto Final - Análisis Exploratorio de Datos y Visualización (AEDV)**
+# 📊 Visual and Exploratory Analysis of Economic Factors (NUTS 2) (Spain | EU)
+
+> **Final Project - Exploratory Data Analysis and Visualization (AEDV)**
 > 
 [![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)](https://www.r-project.org/)
 [![Methodology](https://img.shields.io/badge/Methodology-CRISP--DM-orange?style=flat-square)]()
 [![Data](https://img.shields.io/badge/Source-Eurostat-blue?style=flat-square)](https://ec.europa.eu/eurostat)
-[![Tecnologías](https://skillicons.dev/icons?i=r,github,windows&perline=4)](https://skillicons.dev)
-## 📝 Descripción
-Este proyecto realiza un análisis profundo de los ingresos de los hogares en regiones europeas, siendo uno de los focos centrales España (**NUTS 2**). 
-Se ha estructurado siguiendo el estándar **CRISP-DM** (*Cross-Industry Standard Process for Data Mining*) para garantizar un flujo de trabajo reproducible y orientado a resultados técnicos y de negocio.
+[![Technologies](https://skillicons.dev/icons?i=r,github,windows&perline=4)](https://skillicons.dev)
+## 📝 Description
+This project carries out an in-depth analysis of household income across European regions, with Spain as one of the central focuses (**NUTS 2**).
+It has been structured following the **CRISP-DM** (*Cross-Industry Standard Process for Data Mining*) standard to guarantee a reproducible workflow oriented towards both technical and business results.
 
-## 🚀 Accesos directos
-* 📄 **[Ver Memoria del Proyecto (Web)](https://aythamilorenzo.github.io/Analisis-ingresos-de-los-hogares-NUTS2/ModeloMemoriaProyectoPersonalAEDV.html)**
-* 🌍 **[Ver Cuadro de Mandos del Proyecto (Web)](https://aythamilorenzo.shinyapps.io/dashboardproyectopersonal/)**
+## 🚀 Shortcuts
+* 📄 **[View Project Report (Web)](https://aythamilorenzo.github.io/Analisis-ingresos-de-los-hogares-NUTS2/ModeloMemoriaProyectoPersonalAEDV.html)**
+* 🌍 **[View Project Dashboard (Web)](https://aythamilorenzo.shinyapps.io/dashboardproyectopersonal/)**
 
-## 🔄 Ciclo de Vida del Proyecto
+## 🔄 Project Lifecycle
 
 ### 1. Business Understanding
-El objetivo principal es identificar y cuantificar las disparidades económicas regionales dentro de la Unión Europea. Se busca responder a:
-* ¿Cuáles son las brechas de ingresos entre las regiones más y menos favorecidas?
-* ¿Existe un patrón geográfico claro (Norte-Sur / Este-Oeste)?
+The main goal is to identify and quantify regional economic disparities within the European Union. It aims to answer:
+* What are the income gaps between the most and least favoured regions?
+* Is there a clear geographic pattern (North-South / East-West)?
 
 ### 2. Data Understanding
-Utilización de microdatos oficiales de **Eurostat**, específicamente el dataset `nama_10r_2hhinc`. Se analizan variables de ingresos brutos, impuestos y transferencias sociales para calcular la renta disponible real por habitante. Además
-se utiliza un dataset secundario de poblacion para convertir datos a **per cápita**.
+Use of official **Eurostat** microdata, specifically the `nama_10r_2hhinc` dataset. Gross income, tax and social transfer variables are analysed to compute real disposable income per capita. A secondary
+population dataset is also used to convert the figures to **per capita** values.
 
 ### 3. Data Preparation
-* **Filtrado:** Limpieza de niveles jerárquicos NUTS 0 y 1 para aislar el análisis en el nivel regional (NUTS 2).
-* **Merging:** Cruce de datos económicos con censos de población para obtener métricas per cápita.
-* **Wrangling:** Gestión de valores ausentes (NAs) y normalización de moneda.
+* **Filtering:** Cleanup of the hierarchical NUTS 0 and 1 levels to isolate the analysis at the regional level (NUTS 2).
+* **Merging:** Joining economic data with population censuses to obtain per capita metrics.
+* **Wrangling:** Handling of missing values (NAs) and currency normalisation.
 
 ### 4. Modeling
-* **Análisis Exploratorio (EDA):** Generación de estadísticas descriptivas robustas.
-* **Geospatial Analysis:** Creación de mapas coropléticos utilizando la librería `sf` para visualizar la distribución espacial de la riqueza.
+* **Exploratory Analysis (EDA):** Generation of robust descriptive statistics.
+* **Geospatial Analysis:** Creation of choropleth maps using the `sf` library to visualise the spatial distribution of wealth.
 
 ### 5. Evaluation
-Contraste de los hallazgos con los informes de cohesión de la Comisión Europea. Los resultados confirman la persistencia de brechas estructurales a pesar de los fondos de convergencia.
+Findings are contrasted against the European Commission's cohesion reports. The results confirm the persistence of structural gaps despite the convergence funds.
 
 ### 6. Deployment
-Despliegue de resultados mediante un informe dinámico en **R Markdown**, diseñado para ser exportado a PDF o HTML, y un **cuadro de mandos** desarrollado con la librería shiny, permitiendo una lectura técnica y ejecutiva simultánea.
+Deployment of the results through a dynamic **R Markdown** report, designed to be exported to PDF or HTML, and a **dashboard** built with the shiny library, allowing a simultaneous technical and executive reading.
 
 ---
 
 
-## 📂 Estructura del Proyecto
-* `utilidades.R`: Scripts de soporte con funciones utilizadas en las distintas gráficas.
-* `ModeloMemoriaProyectoPersonalAEDV.Rmd`: Código en bruto sobre el desarrollo del proyecto.
-* `ModeloMemoriaProyectoPersonalAEDV.html`: Cuaderno maestro con el desarrollo de las 6 fases.
-* `poblacion.csv` / `nama_10r_2hhinc.csv`: Datasets utilizados en el análisis.
-* `portada.jpg`: Imagen utilizada como portada del html del proyecto.
-* `ODS.xlsx`: Hoja de excel con los objetivos de desarrollo sostenible visibles en la fase de introducción del proyecto.
-* `DashboardProyectoPersonal.Rmd`: Código en bruto sobre el desarrollo del cuadro.
+## 📂 Project Structure
+* `utilidades.R`: Support scripts with functions used across the different charts.
+* `ModeloMemoriaProyectoPersonalAEDV.Rmd`: Raw code for the project development.
+* `ModeloMemoriaProyectoPersonalAEDV.html`: Master notebook with the development of the 6 phases.
+* `poblacion.csv` / `nama_10r_2hhinc.csv`: Datasets used in the analysis.
+* `portada.jpg`: Image used as the cover of the project HTML.
+* `ODS.xlsx`: Excel sheet with the sustainable development goals shown in the introduction phase of the project.
+* `DashboardProyectoPersonal.Rmd`: Raw code for the dashboard development.
 
 ---
 
-## ✅ Dependencias
+## ✅ Dependencies
 
 * **IDE**: `RStudio`
-* **Librerías utilizadas**: `DT`, `googlesheets4`, `kableExtra`, `flexdashboard`, `highcharter`, `fpp3`, `openxlsx`, `leaflet`, `geojsonio`, `plotly`, `ggplot2`, `gganimate`, `tidyverse`, `eurostat`, `knitr`
-* **Otros documentos**: `utilidades.R`
+* **Libraries used**: `DT`, `googlesheets4`, `kableExtra`, `flexdashboard`, `highcharter`, `fpp3`, `openxlsx`, `leaflet`, `geojsonio`, `plotly`, `ggplot2`, `gganimate`, `tidyverse`, `eurostat`, `knitr`
+* **Other documents**: `utilidades.R`
